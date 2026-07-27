@@ -1,0 +1,10 @@
+name: gsfe-agent
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10,<3.13
+  - ase>=3.22
+  - matplotlib>=3.7
+  - numpy>=1.24
+  - pyyaml>=6.0
+  - pip

@@ -1,0 +1,11 @@
+#!/bin/bash
+#BSUB -J gsfe
+#BSUB -n 16
+#BSUB -R "span[ptile=16]"
+#BSUB -o vasp_%J.out
+#BSUB -e vasp_%J.err
+
+set -euo pipefail
+: "${VASP_EXE:?Set VASP_EXE to your licensed VASP executable}"
+
+mpirun -np "${LSB_DJOB_NUMPROC:-16}" "${VASP_EXE}"

@@ -1,0 +1,12 @@
+SYSTEM = GSFE
+PREC   = Accurate
+ENCUT  = 520
+EDIFF  = 1E-6
+EDIFFG = -0.02
+IBRION = 2
+NSW    = 200
+ISIF   = 2
+ISYM   = 0
+LREAL  = Auto
+LWAVE  = .FALSE.
+LCHARG = .FALSE.

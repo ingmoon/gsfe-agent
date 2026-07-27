@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+
+# Local configuration
+.env
+cluster.env
+
+# GSFE run artifacts
+outputs/
+output/
+.cluster/
+cluster_job.json
+auto_size_report.json
+contact_report.json
+quality_report.json
+quality_report.md
+mace_energy.json
+CONTCAR.mace
+
+# Models and large scientific data
+*.model
+*.pt
+*.pth
+*.extxyz
+*.pdf
+
+# VASP licensed or generated files
+POTCAR*
+OUTCAR
+OSZICAR
+WAVECAR
+CHGCAR
+CHG
+vasprun.xml
+vaspout.h5
+XDATCAR
+DOSCAR
+EIGENVAL
+IBZKPT
+PCDAT
+REPORT
